@@ -763,7 +763,7 @@
       solution: 'Designed a circular B2B/B2C platform with QR Paspor, digital waste tracking, reward points, partner management, and productive waqf impact dashboard.',
       stack: 'Prioritized QR Paspor & simple MSME partner onboarding in Figma over complex IoT bin hardware so coffee shops can adopt immediately with zero capex.',
       impact: 'Structured end-to-end product architecture bridging environmental sustainability, MSME ops, and measurable social impact. Lesson: B2B2C incentives must reward both the merchant and end-customer.',
-      url: ''
+      url: 'https://struk-ku-f8mp.vercel.app/'
     }
   };
 
